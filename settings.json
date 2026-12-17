@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "Lifeseal9.aternos.me:11538",
+    "port": 11538,
     "version": "",
     "try-creative": false
   },
